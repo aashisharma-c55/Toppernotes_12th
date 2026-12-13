@@ -2,6 +2,12 @@
 
 **Turn your preparation into success with quality notes.**
 
+## 🌐 Live Demo
+
+Explore the website here:
+
+🚀 **[Visit 12th Board Hub – Live Website](https://aashisharma-c55.github.io/Toppernotes_12th/)**
+
 ## 📖 Overview
 
 **12th Board Hub** is a digital learning platform designed specifically for CBSE Class 12 students. It provides access to high-quality handwritten notes prepared by toppers, along with essential study materials to help students prepare effectively for their board examinations.
